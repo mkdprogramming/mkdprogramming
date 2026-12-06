@@ -33,28 +33,30 @@ My rule is simple: **AI assists, humans decide — especially on critical paths.
 
 ## 🔭 What I'm Building
 
+All 15 apps are live on Vercel — click **Live Demo** to try them.
+
 ### 🌐 Network & AI — first
-| Project | What it is | Stack |
-|---|---|---|
-| [netpulse-ai](https://github.com/mkdprogramming/netpulse-ai) | Network scanner, latency monitor & AI anomaly detection | Python, FastAPI, CLI |
-| [it-ops-ai](https://github.com/mkdprogramming/it-ops-ai) | IT ops & DevOps — incidents, changes, vendors, SLA & uptime | Python, FastAPI, SQLite |
-| [doc-scanner-ai](https://github.com/mkdprogramming/doc-scanner-ai) | AI document scanner — classify, extract fields, summarise | Python, FastAPI, OCR, Docker |
-| [ai-business-store](https://github.com/mkdprogramming/ai-business-store) | E-commerce store with AI recommender + chatbot | Python, FastAPI, HTML |
-| [project-management-ai](https://github.com/mkdprogramming/project-management-ai) | AI project management — sprints, Kanban, risk & workload | Python, FastAPI, SQLite, Jira-style |
-| [flight-management-ai](https://github.com/mkdprogramming/flight-management-ai) | Flight search, booking & AI delay-risk predictor | Python, FastAPI, SQLite |
-| [hospital-management-ai](https://github.com/mkdprogramming/hospital-management-ai) | Patients, appointments, beds & AI triage | Python, FastAPI, SQLite |
-| [gym-management-ai](https://github.com/mkdprogramming/gym-management-ai) | Members, check-in & AI workout planner | Python, FastAPI, SQLite |
-| [rice-mill-ai](https://github.com/mkdprogramming/rice-mill-ai) | Paddy, milling yield & AI price forecast | Python, FastAPI, SQLite |
-| [ship-management-ai](https://github.com/mkdprogramming/ship-management-ai) | Vessels, voyages & AI route-fuel optimiser | Python, FastAPI, SQLite |
-| [road-engineer-ai](https://github.com/mkdprogramming/road-engineer-ai) | Pavement distress check & BDT cost estimator | Python, FastAPI |
+| Project | What it is | Stack | Live Demo |
+|---|---|---|---|
+| [netpulse-ai](https://github.com/mkdprogramming/netpulse-ai) | Network scanner, latency monitor & AI anomaly detection | Python, FastAPI, CLI | [Live Demo](https://netpulse-ai-chi.vercel.app/ui) |
+| [it-ops-ai](https://github.com/mkdprogramming/it-ops-ai) | IT ops & DevOps — incidents, changes, vendors, SLA & uptime | Python, FastAPI, SQLite | [Live Demo](https://it-ops-ai.vercel.app/ui/) |
+| [doc-scanner-ai](https://github.com/mkdprogramming/doc-scanner-ai) | AI document scanner — classify, extract fields, summarise | Python, FastAPI, OCR, Docker | [Live Demo](https://doc-scanner-ai.vercel.app/ui) |
+| [ai-business-store](https://github.com/mkdprogramming/ai-business-store) | E-commerce store with AI recommender + chatbot | Python, FastAPI, HTML | [Live Demo](https://ai-business-store.vercel.app/store) |
+| [project-management-ai](https://github.com/mkdprogramming/project-management-ai) | AI project management — sprints, Kanban, risk & workload | Python, FastAPI, SQLite, Jira-style | [Live Demo](https://project-management-ai-psi.vercel.app/board-ui/) |
+| [flight-management-ai](https://github.com/mkdprogramming/flight-management-ai) | Flight search, booking & AI delay-risk predictor | Python, FastAPI, SQLite | [Live Demo](https://flight-management-ai.vercel.app/ui) |
+| [hospital-management-ai](https://github.com/mkdprogramming/hospital-management-ai) | Patients, appointments, beds & AI triage | Python, FastAPI, SQLite | [Live Demo](https://hospital-management-ai-mu.vercel.app/ui) |
+| [gym-management-ai](https://github.com/mkdprogramming/gym-management-ai) | Members, check-in & AI workout planner | Python, FastAPI, SQLite | [Live Demo](https://gym-management-ai.vercel.app/ui) |
+| [rice-mill-ai](https://github.com/mkdprogramming/rice-mill-ai) | Paddy, milling yield & AI price forecast | Python, FastAPI, SQLite | [Live Demo](https://rice-mill-ai.vercel.app/ui) |
+| [ship-management-ai](https://github.com/mkdprogramming/ship-management-ai) | Vessels, voyages & AI route-fuel optimiser | Python, FastAPI, SQLite | [Live Demo](https://ship-management-ai.vercel.app/ui) |
+| [road-engineer-ai](https://github.com/mkdprogramming/road-engineer-ai) | Pavement distress check & BDT cost estimator | Python, FastAPI | [Live Demo](https://road-engineer-ai.vercel.app/dashboard) |
 
 ### 🧩 More systems
-| Project | What it is | Stack |
-|---|---|---|
-| [medifolio](https://github.com/mkdprogramming/medifolio) | Pharmacy inventory, expiry alerts & interaction checker | Python, FastAPI |
-| [shopcoffee](https://github.com/mkdprogramming/shopcoffee) | Coffee shop ordering, POS & loyalty | Python, FastAPI |
-| [marriage-management](https://github.com/mkdprogramming/marriage-management) | Wedding guests, RSVP, budget & seating planner | Python, FastAPI |
-| [portfolio-engine](https://github.com/mkdprogramming/portfolio-engine) | Generate a portfolio site from one YAML file | Python, FastAPI, CLI |
+| Project | What it is | Stack | Live Demo |
+|---|---|---|---|
+| [medifolio](https://github.com/mkdprogramming/medifolio) | Pharmacy inventory, expiry alerts & interaction checker | Python, FastAPI | [Live Demo](https://medifolio-phi.vercel.app/ui) |
+| [shopcoffee](https://github.com/mkdprogramming/shopcoffee) | Coffee shop ordering, POS & loyalty | Python, FastAPI | [Live Demo](https://shopcoffee-nu.vercel.app/ui/) |
+| [marriage-management](https://github.com/mkdprogramming/marriage-management) | Wedding guests, RSVP, budget & seating planner | Python, FastAPI | [Live Demo](https://marriage-management-seven.vercel.app/ui/) |
+| [portfolio-engine](https://github.com/mkdprogramming/portfolio-engine) | Generate a portfolio site from one YAML file | Python, FastAPI, CLI | [Live Demo](https://portfolio-engine-iota.vercel.app/preview) |
 
 > Every project: `git clone` → `pip install -r requirements.txt` → `uvicorn src.main:app --reload` — or `docker compose up --build`.
 
