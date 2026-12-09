@@ -15,14 +15,6 @@ I build small, real, production-minded systems with AI inside — not demos that
 
 ## About Me
 
-I'm a Senior IT Administrator in Dhaka with **6+ years in IT operations, networking and cybersecurity** — and an AI-native software engineer building full systems end to end: API, data, AI logic, Docker, and CI/CD.
-
-- **Now:** Senior IT Administrator, Astha IT (May 2024 – present) — IT strategy, ERP training for 100+ staff, secure VPN networks for 120+ users at **99.9% uptime**, 250+ tickets/month, 7 vendors
-- **Before:** Executive IT, Mika Securities Ltd. (DSE stock broker) — DSE trading engine, BSEC/DSE compliance; Technical Support Analyst, Ananta Group
-- **Results:** service delivery **+25%**, security incidents **−30%**, operational efficiency **+20%**
-- **Education:** BSc in Software Engineering, Daffodil International University · Master of ICT, Bangladesh University of Professionals · ACMP, IBA, University of Dhaka
-- **Certified:** CCNA · MikroTik MTCNA / MTCRE / MTCSE · AWS Solutions Architect – Associate · AWS Cloud Practitioner · Microsoft Cloud & AI Bootcamp · DevOps Career Path
-
 My rule is simple: **AI assists, humans decide — especially on critical paths.** And **architecture outlasts code** — so I keep every project clean, typed, tested, and deployable from day one.
 
 - 🔭 Currently building: AI-powered management systems for real Bangladeshi businesses — hospitals, rice mills, gyms, pharmacies, ships, weddings — plus AI project & IT-ops management
