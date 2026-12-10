@@ -3,6 +3,7 @@
 **AI Software Engineer · DevOps Engineer — AI-Native**
 
 📍 Uttara, Dhaka, Bangladesh · 💼 Senior IT Administrator, Astha IT · 🎓 BSc in Software Engineering, DIU
+📱 WhatsApp: +8801748427330 — [Chat on WhatsApp](https://wa.me/8801748427330)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=AI-First+Thinker;Problem+Solver;AI-Native+Engineer;Ship+Real+Systems" alt="Typing SVG" />
